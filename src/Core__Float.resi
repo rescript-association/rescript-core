@@ -102,7 +102,7 @@ module Constants: {
   ## Examples
 
   ```rescript
-  Float.Constants.minValue
+  Float.Constants.maxValue
   ```
   */
   @val
